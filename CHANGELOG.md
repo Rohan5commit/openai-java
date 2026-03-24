@@ -1,5 +1,14 @@
 # Changelog
 
+## 4.29.2 (2026-03-24)
+
+Full Changelog: [v4.29.1...v4.29.2](https://github.com/openai/openai-java/compare/v4.29.1...v4.29.2)
+
+### Chores
+
+* **ci:** skip lint on metadata-only changes ([ed9e951](https://github.com/openai/openai-java/commit/ed9e95194d3cf44c896f44b6d57f310c12fd39b9))
+* **tests:** bump steady to v0.19.7 ([924632a](https://github.com/openai/openai-java/commit/924632a2c973f7fac6e67cd063f906efbf7148f4))
+
 ## 4.29.1 (2026-03-23)
 
 Full Changelog: [v4.29.0...v4.29.1](https://github.com/openai/openai-java/compare/v4.29.0...v4.29.1)
